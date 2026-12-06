@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeNote — Privacy Policy & Support</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --card: #ffffff;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e7e5e4;
+      --accent: #007aff;
+      --accent-soft: #eff6ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --card: #1c1c1e;
+        --text: #f5f5f4;
+        --muted: #a8a29e;
+        --border: #2c2c2e;
+        --accent: #0a84ff;
+        --accent-soft: #172554;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 28px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+    }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 28px 0 10px;
+      letter-spacing: -0.01em;
+    }
+    h2:first-of-type { margin-top: 12px; }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    .muted { color: var(--muted); }
+    .contact-box {
+      margin-top: 28px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>LifeNote · 记录生活</h1>
+        <p>Privacy Policy &amp; App Support</p>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" onclick="setLang('en', this)">English</button>
+        <button class="lang-btn" onclick="setLang('zh-hans', this)">简体中文</button>
+        <button class="lang-btn" onclick="setLang('zh-hant', this)">繁體中文</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <!-- ENGLISH -->
+      <section data-lang="en" class="visible">
+        <span class="pill">Effective Date: December 6, 2026</span>
+        <p><strong>LifeNote</strong> (“we”, “our”, or “the App”) is a private multimedia journal designed to keep your memories completely under your own control. We do <strong>not</strong> require an account, do <strong>not</strong> display ads, do <strong>not</strong> include third-party analytics or tracking SDKs, and do <strong>not</strong> collect, sell, or share your personal data.</p>
+
+        <h2>1. Data Collection &amp; Storage</h2>
+        <ul>
+          <li><strong>No Developer Collection:</strong> All text notes, tags, photos, videos, voice memos, reminders, and map coordinates you create in LifeNote are stored locally on your device. We operate no developer servers and never receive your content.</li>
+          <li><strong>Optional Personal iCloud Backup:</strong> If you enable iCloud Backup in Settings, LifeNote uses Apple’s private iCloud container (<code>iCloud.com.tobytaro.LifeNote</code>) associated with your own Apple ID to incrementally back up your database and media. Only you can access this data through your Apple ID; we cannot read or access it.</li>
+          <li><strong>Local Security Settings:</strong> App passcode and Face ID / Touch ID lock preferences remain strictly on your device and are never synced to iCloud or transmitted externally.</li>
+        </ul>
+
+        <h2>2. Device Permissions (Used Only When You Trigger Them)</h2>
+        <ul>
+          <li><strong>Camera &amp; Microphone:</strong> Accessed only when you choose to take a photo, record a video, or record a voice memo inside the app.</li>
+          <li><strong>Photo Library:</strong> Accessed only when you pick existing photos/videos, optionally read original photo capture date/location metadata (when enabled in Settings), or save a newly taken camera photo to your library.</li>
+          <li><strong>Location (When In Use):</strong> Accessed only when you tap to record your current location on a note or open the Map tab to view your position alongside your geotagged memories.</li>
+          <li><strong>Face ID / Touch ID:</strong> Used solely to unlock the app locally if you enable Passcode Protect. Biometric verification is handled entirely by iOS; LifeNote never sees or stores biometric data.</li>
+          <li><strong>Notifications:</strong> Used solely for optional local reminders that you explicitly schedule on your notes.</li>
+        </ul>
+
+        <h2>3. Tracking &amp; Third-Party Services</h2>
+        <p>LifeNote contains zero third-party advertising networks, analytics libraries, crash-reporting SDKs, or cross-app tracking mechanisms.</p>
+
+        <h2>4. Data Deletion &amp; Your Control</h2>
+        <p>You can edit or delete any note, photo, video, voice memo, or backup at any time directly inside the app, delete the app from your device, or manage/remove your private iCloud backup data from iOS Settings → Apple Account → iCloud.</p>
+
+        <h2>5. Children’s Privacy</h2>
+        <p>Because LifeNote does not collect personal information from anyone, we do not knowingly collect any personal information from children.</p>
+
+        <div class="contact-box" id="support">
+          <strong>Contact &amp; Support</strong><br />
+          Developer: Zhixiong Ye<br />
+          Email: <a href="mailto:ty@ttgamestudio.com">ty@ttgamestudio.com</a>
+        </div>
+      </section>
+
+      <!-- SIMPLIFIED CHINESE -->
+      <section data-lang="zh-hans">
+        <span class="pill">生效日期：2026年12月6日</span>
+        <p><strong>LifeNote（记录生活）</strong> 是一款注重纯净与隐私的私人多媒体日记应用。我们始终坚持<strong>不注册账号、无广告、无第三方统计与追踪 SDK</strong>，也<strong>不会收集、出售或共享</strong>您的任何个人数据。</p>
+
+        <h2>1. 数据收集与存储方式</h2>
+        <ul>
+          <li><strong>开发者不收集任何数据：</strong>您在 LifeNote 中记录的所有文字、标签、照片、视频、语音备忘录、提醒与地理位置坐标均仅保存在您的设备本地。我们不设任何开发者服务器，绝不会上传或查看您的任何记录内容。</li>
+          <li><strong>可选个人 iCloud 增量备份：</strong>当您在「设置」中开启 iCloud 备份时，应用会调用苹果为您个人 Apple ID 分配的私有 iCloud 容器（<code>iCloud.com.tobytaro.LifeNote</code>）来备份您的日记数据库与媒体文件。该数据完全归属于您自己的 Apple ID，开发者无权也无法访问。</li>
+          <li><strong>本地安全设置：</strong>应用密码锁与 Face ID / Touch ID 偏好设置仅保存在当前设备本地，不会同步至 iCloud 或发送至外部。</li>
+        </ul>
+
+        <h2>2. 系统权限说明（仅在您主动操作时触发）</h2>
+        <ul>
+          <li><strong>相机与麦克风：</strong>仅在您主动使用拍照、摄像或录制语音备忘录功能时调用。</li>
+          <li><strong>照片图库：</strong>仅在您从相册挑选照片/视频、在设置开启「自动读取原图拍摄时间/地点」读取 EXIF 元数据，或保存拍摄的新照片时访问。</li>
+          <li><strong>定位权限（使用期间）：</strong>仅在您点击记录当前位置或打开「地图」标签页展示当前位置时调用。</li>
+          <li><strong>面容 ID / 触控 ID：</strong>仅在您开启应用密码锁后用于本地解锁验证；所有生物识别运算均由 iOS 系统在安全隔区完成，应用本身不会读取或存储任何生物特征数据。</li>
+          <li><strong>通知权限：</strong>仅用于为您手动设置提醒时间的日记发送本机提醒通知。</li>
+        </ul>
+
+        <h2>3. 追踪与第三方服务</h2>
+        <p>LifeNote 不包含任何第三方广告平台、数据分析统计、崩溃上报 SDK 或跨应用追踪代码。</p>
+
+        <h2>4. 数据控制与删除</h2>
+        <p>您可以随时在应用内编辑或删除单条记录、照片、视频及语音，也可以随时卸载应用或前往 iOS「设置 → Apple 账号 → iCloud」管理并删除个人 iCloud 备份数据。</p>
+
+        <h2>5. 未成年人隐私</h2>
+        <p>鉴于 LifeNote 不收集任何用户的个人信息，我们亦不会有意收集未成年人的任何个人信息。</p>
+
+        <div class="contact-box">
+          <strong>联系与技术支持</strong><br />
+          开发者：Zhixiong Ye<br />
+          联系邮箱：<a href="mailto:ty@ttgamestudio.com">ty@ttgamestudio.com</a>
+        </div>
+      </section>
+
+      <!-- TRADITIONAL CHINESE -->
+      <section data-lang="zh-hant">
+        <span class="pill">生效日期：2026年12月6日</span>
+        <p><strong>LifeNote（記錄生活）</strong> 是一款重視純淨與隱私的私人多媒體日記應用。我們始終堅持<strong>無需註冊帳號、無廣告、無第三方統計與追蹤 SDK</strong>，亦<strong>不會收集、出售或分享</strong>您的任何個人資料。</p>
+
+        <h2>1. 資料收集與儲存方式</h2>
+        <ul>
+          <li><strong>開發者不收集任何資料：</strong>您在 LifeNote 中建立的所有文字、標籤、照片、影片、語音備忘錄、提醒與地理座標皆僅儲存於您的裝置本機。我們不設任何開發者伺服器，絕不會上傳或存取您的任何內容。</li>
+          <li><strong>可選個人 iCloud 增量備份：</strong>當您於「設定」中開啟 iCloud 備份時，應用僅透過 Apple 為您的個人 Apple ID 提供的私有 iCloud 容器（<code>iCloud.com.tobytaro.LifeNote</code>）備份資料庫與媒體檔案，開發者完全無法讀取或存取。</li>
+          <li><strong>本機安全設定：</strong>密碼鎖與 Face ID / Touch ID 設定僅保留於裝置本機，不會同步至 iCloud 或傳送至外部。</li>
+        </ul>
+
+        <h2>2. 系統權限說明（僅於您主動操作時請求）</h2>
+        <ul>
+          <li><strong>相機與麥克風：</strong>僅在您主動拍照、錄影或錄製語音備忘錄時使用。</li>
+          <li><strong>照片圖庫：</strong>僅在您選取照片／影片、啟用讀取原圖拍攝日期／位置 EXIF 中繼資料，或儲存拍攝照片時存取。</li>
+          <li><strong>定位權限（使用期間）：</strong>僅在您標記目前位置或開啟「地圖」分頁顯示目前位置時使用。</li>
+          <li><strong>Face ID / Touch ID：</strong>僅於啟用密碼鎖時在本機進行解鎖驗證，生物特徵資料由 iOS 系統安全處理，應用絕不存取或儲存。</li>
+          <li><strong>通知權限：</strong>僅用於傳送您為日記設定的本機提醒通知。</li>
+        </ul>
+
+        <h2>3. 追蹤與第三方服務</h2>
+        <p>LifeNote 未整合任何第三方廣告、分析統計或追蹤 SDK。</p>
+
+        <h2>4. 資料控制與刪除</h2>
+        <p>您可隨時於應用內刪除任何紀錄或媒體，亦可移除應用或至 iOS「設定 → Apple 帳號 → iCloud」刪除個人備份資料。</p>
+
+        <div class="contact-box">
+          <strong>聯絡與支援</strong><br />
+          開發者：Zhixiong Ye<br />
+          電子郵件：<a href="mailto:ty@ttgamestudio.com">ty@ttgamestudio.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Zhixiong Ye · LifeNote. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang, btn) {
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+    }
+    (function () {
+      const p = new URLSearchParams(location.search).get('lang');
+      const nav = (navigator.language || '').toLowerCase();
+      let target = 'en';
+      if (p === 'zh-hant' || p === 'zh-tw' || p === 'zh-hk') target = 'zh-hant';
+      else if (p === 'zh' || p === 'zh-hans' || p === 'zh-cn') target = 'zh-hans';
+      else if (!p && (nav.includes('hant') || nav.includes('tw') || nav.includes('hk'))) target = 'zh-hant';
+      else if (!p && nav.startsWith('zh')) target = 'zh-hans';
+      const idx = target === 'en' ? 0 : (target === 'zh-hans' ? 1 : 2);
+      setLang(target, document.querySelectorAll('.lang-btn')[idx]);
+    })();
+  </script>
+</body>
+</html>
