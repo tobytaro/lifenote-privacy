@@ -149,30 +149,35 @@
     <main class="card">
       <!-- ENGLISH -->
       <section data-lang="en" class="visible">
-        <span class="pill">Effective Date: December 6, 2026</span>
+        <span class="pill">Effective Date: December 27, 2026</span>
         <p><strong>LifeNote</strong> (“we”, “our”, or “the App”) is a private multimedia journal designed to keep your memories completely under your own control. We do <strong>not</strong> require an account, do <strong>not</strong> display ads, do <strong>not</strong> include third-party analytics or tracking SDKs, and do <strong>not</strong> collect, sell, or share your personal data.</p>
 
         <h2>1. Data Collection &amp; Storage</h2>
         <ul>
-          <li><strong>No Developer Collection:</strong> All text notes, tags, photos, videos, voice memos, reminders, and map coordinates you create in LifeNote are stored locally on your device. We operate no developer servers and never receive your content.</li>
-          <li><strong>Optional Personal iCloud Backup:</strong> If you enable iCloud Backup in Settings, LifeNote uses Apple’s private iCloud container (<code>iCloud.com.tobytaro.LifeNote</code>) associated with your own Apple ID to incrementally back up your database and media. Only you can access this data through your Apple ID; we cannot read or access it.</li>
-          <li><strong>Local Security Settings:</strong> App passcode and Face ID / Touch ID lock preferences remain strictly on your device and are never synced to iCloud or transmitted externally.</li>
+          <li><strong>No Developer Collection:</strong> All notes, stories, tags, photos, videos, voice memos, speech transcripts, State of Mind logs, and map coordinates you create in LifeNote are stored locally on your device. We operate no developer servers and never receive your content.</li>
+          <li><strong>Optional Unified iCloud Sync &amp; Backup:</strong> If you enable iCloud Sync &amp; Backup in Settings, LifeNote uses Apple’s private CloudKit container (<code>iCloud.com.tobytaro.LifeNote</code>) associated with your own Apple ID to sync and back up your journal across your iPhone and iPad. Only you can access this data through your Apple ID; we cannot read or access it.</li>
+          <li><strong>100% On-Device Intelligence &amp; Search:</strong> Voice transcription, Apple Vision photo text recognition (OCR), visual scene concept indexing, and local semantic search embeddings all run strictly on your device. Indexes are stored locally and never leave your device or train external models.</li>
+          <li><strong>Local Security &amp; Passcode Recovery:</strong> App passcode and Face ID / Touch ID lock preferences remain strictly on each device and are never synced to iCloud or transmitted externally. After 3 consecutive failed passcode attempts, local iOS device-owner authentication (Face ID / Touch ID / device passcode) allows you to safely reset or disable the lock.</li>
         </ul>
 
-        <h2>2. Device Permissions (Used Only When You Trigger Them)</h2>
+        <h2>2. Device Permissions &amp; Apple System Services (Only When Triggered)</h2>
         <ul>
           <li><strong>Camera &amp; Microphone:</strong> Accessed only when you choose to take a photo, record a video, or record a voice memo inside the app.</li>
-          <li><strong>Photo Library:</strong> Accessed only when you pick existing photos/videos, optionally read original photo capture date/location metadata (when enabled in Settings), or save a newly taken camera photo to your library.</li>
-          <li><strong>Location (When In Use):</strong> Accessed only when you tap to record your current location on a note or open the Map tab to view your position alongside your geotagged memories.</li>
-          <li><strong>Face ID / Touch ID:</strong> Used solely to unlock the app locally if you enable Passcode Protect. Biometric verification is handled entirely by iOS; LifeNote never sees or stores biometric data.</li>
-          <li><strong>Notifications:</strong> Used solely for optional local reminders that you explicitly schedule on your notes.</li>
+          <li><strong>Photo Library:</strong> Accessed only when you pick existing photos/videos, read original capture date, time zone, and location EXIF metadata, or save a newly captured photo to your library.</li>
+          <li><strong>Location (When In Use):</strong> Used to attach recording/event places, resolve local event time zones, display your position on the Map tab, suggest nearby venues, and look up event weather.</li>
+          <li><strong>Speech Recognition (On-Device):</strong> Used only when you enable voice transcription to convert your voice memos into searchable text directly on your device.</li>
+          <li><strong>Apple WeatherKit (Event Weather):</strong> To display current weather or hourly historical weather (since August 1, 2021) for an entry, LifeNote sends only the event’s coordinates and timestamp directly to Apple’s native WeatherKit service—with no user identifier, no journal content, and no third-party weather vendor. The official Apple Weather trademark and legal data-sources link appear in the footer of Settings.</li>
+          <li><strong>Apple Health (HealthKit — Write-Only State of Mind):</strong> Strictly optional and disabled by default. When enabled, LifeNote performs a one-way write of the State of Mind you record in your notes to Apple Health (<code>HKStateOfMind</code>). LifeNote never requests read access to Apple Health, never uploads health data to developer servers, and never uses health data for advertising, marketing, or data mining.</li>
+          <li><strong>Apple Journaling Suggestions:</strong> Invoked only when you tap the suggestions button inside the editor. Apple’s private system picker remains sandboxed; LifeNote only receives the specific items you explicitly choose to import, which stay local or in your private iCloud container.</li>
+          <li><strong>Face ID / Touch ID:</strong> Used solely for local app unlock and forgot-passcode owner verification. Biometric verification is handled entirely by iOS; LifeNote never sees or stores biometric data.</li>
+          <li><strong>Silent CloudKit Sync Notifications (<code>remote-notification</code>):</strong> Used strictly to wake background updates from your private iCloud container when syncing across your devices. LifeNote sends zero promotional or marketing push notifications.</li>
         </ul>
 
-        <h2>3. Tracking &amp; Third-Party Services</h2>
-        <p>LifeNote contains zero third-party advertising networks, analytics libraries, crash-reporting SDKs, or cross-app tracking mechanisms.</p>
+        <h2>3. Tracking, Purchases &amp; Third-Party Services</h2>
+        <p>LifeNote contains zero third-party advertising networks, analytics libraries, crash-reporting SDKs, or cross-app tracking mechanisms. Optional subscriptions, Lifetime purchases, Family Sharing, and Founding Pro eligibility checks are processed solely through Apple’s StoreKit 2 framework.</p>
 
-        <h2>4. Data Deletion &amp; Your Control</h2>
-        <p>You can edit or delete any note, photo, video, voice memo, or backup at any time directly inside the app, delete the app from your device, or manage/remove your private iCloud backup data from iOS Settings → Apple Account → iCloud.</p>
+        <h2>4. Data Export, Deletion &amp; Your Control</h2>
+        <p>Your data always belongs to you. Full lossless <strong>Open Vault</strong> export and import are permanently free, and optional <strong>Scoped Memory Pack</strong> exports let you filter by Story, Tag, or Date Range with optional exact-coordinate redaction and private-tag exclusion. You can edit or delete any entry or media inside the app (and permanently clear items in Recently Deleted), uninstall the app, or manage and remove your private iCloud data from iOS Settings → Apple Account → iCloud.</p>
 
         <h2>5. Children’s Privacy</h2>
         <p>Because LifeNote does not collect personal information from anyone, we do not knowingly collect any personal information from children.</p>
@@ -186,30 +191,35 @@
 
       <!-- SIMPLIFIED CHINESE -->
       <section data-lang="zh-hans">
-        <span class="pill">生效日期：2026年12月6日</span>
+        <span class="pill">生效日期：2026年12月27日</span>
         <p><strong>LifeNote（记录生活）</strong> 是一款注重纯净与隐私的私人多媒体日记应用。我们始终坚持<strong>不注册账号、无广告、无第三方统计与追踪 SDK</strong>，也<strong>不会收集、出售或共享</strong>您的任何个人数据。</p>
 
         <h2>1. 数据收集与存储方式</h2>
         <ul>
-          <li><strong>开发者不收集任何数据：</strong>您在 LifeNote 中记录的所有文字、标签、照片、视频、语音备忘录、提醒与地理位置坐标均仅保存在您的设备本地。我们不设任何开发者服务器，绝不会上传或查看您的任何记录内容。</li>
-          <li><strong>可选个人 iCloud 增量备份：</strong>当您在「设置」中开启 iCloud 备份时，应用会调用苹果为您个人 Apple ID 分配的私有 iCloud 容器（<code>iCloud.com.tobytaro.LifeNote</code>）来备份您的日记数据库与媒体文件。该数据完全归属于您自己的 Apple ID，开发者无权也无法访问。</li>
-          <li><strong>本地安全设置：</strong>应用密码锁与 Face ID / Touch ID 偏好设置仅保存在当前设备本地，不会同步至 iCloud 或发送至外部。</li>
+          <li><strong>开发者不收集任何数据：</strong>您在 LifeNote 中创建的文字、故事、标签、照片、视频、语音备忘录、转写文本、心理状态与地理位置坐标均仅保存在您的设备本地。我们不设任何开发者服务器，绝不会上传或查看您的任何记录内容。</li>
+          <li><strong>可选统一 iCloud 多设备同步与备份：</strong>当您在「设置」中开启 iCloud 多设备同步与备份时，应用会调用苹果为您个人 Apple ID 分配的私有 CloudKit 容器（<code>iCloud.com.tobytaro.LifeNote</code>），在您的 iPhone 与 iPad 之间同步和备份数据。该数据完全归属于您自己的 Apple ID，开发者无权也无法访问。</li>
+          <li><strong>100% 端侧智能与检索：</strong>语音离线转写、Apple Vision 照片文字识别（OCR）、画面场景概念理解与本地语义向量检索均完全在您的设备端完成，索引仅存于本机，绝不上传云端或用于模型训练。</li>
+          <li><strong>本地安全锁与密码找回：</strong>应用密码锁与 Face ID / Touch ID 偏好设置仅保存在当前设备本地，不会同步至 iCloud 或发送至外部。连续输错 3 次应用密码后，可通过本机 iOS 机主身份验证（Face ID / Touch ID / 锁屏密码）安全重设或关闭。</li>
         </ul>
 
-        <h2>2. 系统权限说明（仅在您主动操作时触发）</h2>
+        <h2>2. 系统权限与苹果原生服务说明（仅在您主动操作时触发）</h2>
         <ul>
           <li><strong>相机与麦克风：</strong>仅在您主动使用拍照、摄像或录制语音备忘录功能时调用。</li>
-          <li><strong>照片图库：</strong>仅在您从相册挑选照片/视频、在设置开启「自动读取原图拍摄时间/地点」读取 EXIF 元数据，或保存拍摄的新照片时访问。</li>
-          <li><strong>定位权限（使用期间）：</strong>仅在您点击记录当前位置或打开「地图」标签页展示当前位置时调用。</li>
-          <li><strong>面容 ID / 触控 ID：</strong>仅在您开启应用密码锁后用于本地解锁验证；所有生物识别运算均由 iOS 系统在安全隔区完成，应用本身不会读取或存储任何生物特征数据。</li>
-          <li><strong>通知权限：</strong>仅用于为您手动设置提醒时间的日记发送本机提醒通知。</li>
+          <li><strong>照片图库：</strong>仅在您从相册挑选照片/视频、读取原图拍摄时间/时区/地点 EXIF 元数据，或保存拍摄的新照片时访问。</li>
+          <li><strong>定位权限（使用期间）：</strong>用于标记记录与事件地点、解析事件发生地当地时区、在「地图」标签页展示位置、推荐附近地点以及获取事件天气。</li>
+          <li><strong>语音识别（端侧离线）：</strong>仅在您开启语音转写后，于设备本地将语音备忘录转为可检索文字。</li>
+          <li><strong>Apple WeatherKit（事件天气）：</strong>获取某条记录的实时或历史天气（2021 年 8 月 1 日起）时，仅向苹果官方 WeatherKit 原生服务发送该事件坐标与时间点，不包含用户标识或任何日记内容，无任何第三方天气商。官方 Apple Weather 商标与数据源法律声明链接位于「设置」页底部。</li>
+          <li><strong>苹果「健康」（HealthKit · 心理状态单向只写）：</strong>严格可选且默认关闭。开启后，仅将您在笔记中手动记录的心理状态（<code>HKStateOfMind</code>）单向写入苹果「健康」。LifeNote 绝不读取您的任何健康数据，绝不上传至开发者服务器，亦绝不用于广告、营销或数据挖掘。</li>
+          <li><strong>Apple 手记推荐（JournalingSuggestions）：</strong>仅在您主动点击编辑栏星芒按钮时呼出系统隐私选择器；应用仅在您手动确认导入后才接收所选内容，并仅保存于本地或您的个人私有 iCloud 容器。</li>
+          <li><strong>面容 ID / 触控 ID：</strong>仅在您开启应用密码锁后用于本地解锁与忘记密码时的机主验证；所有生物识别运算均由 iOS 安全隔区完成，应用不会读取或存储任何生物特征数据。</li>
+          <li><strong>静默同步通知（<code>remote-notification</code>）：</strong>仅用于在多设备间唤醒私有 CloudKit 容器的数据同步更新，绝不发送任何营销或促销推送。</li>
         </ul>
 
-        <h2>3. 追踪与第三方服务</h2>
-        <p>LifeNote 不包含任何第三方广告平台、数据分析统计、崩溃上报 SDK 或跨应用追踪代码。</p>
+        <h2>3. 追踪、购买与第三方服务</h2>
+        <p>LifeNote 不包含任何第三方广告平台、数据分析统计、崩溃上报 SDK 或跨应用追踪代码。可选订阅、终生买断、家人共享及创始 Pro 资格验证均完全由苹果 StoreKit 2 托管处理。</p>
 
-        <h2>4. 数据控制与删除</h2>
-        <p>您可以随时在应用内编辑或删除单条记录、照片、视频及语音，也可以随时卸载应用或前往 iOS「设置 → Apple 账号 → iCloud」管理并删除个人 iCloud 备份数据。</p>
+        <h2>4. 数据导出、控制与删除</h2>
+        <p>您的数据始终归您所有。全量无损 <strong>Open Vault</strong> 导出与导入永久免费，可选的「按需导出记忆包」支持按故事、标签或日期范围导出（可选隐藏精确坐标与排除私密标签）。您可以随时在应用内编辑或删除单条记录与媒体（并在「最近删除」中彻底清除），也可随时卸载应用或前往 iOS「设置 → Apple 账号 → iCloud」管理并删除个人 iCloud 数据。</p>
 
         <h2>5. 未成年人隐私</h2>
         <p>鉴于 LifeNote 不收集任何用户的个人信息，我们亦不会有意收集未成年人的任何个人信息。</p>
@@ -223,30 +233,38 @@
 
       <!-- TRADITIONAL CHINESE -->
       <section data-lang="zh-hant">
-        <span class="pill">生效日期：2026年12月6日</span>
+        <span class="pill">生效日期：2026年12月27日</span>
         <p><strong>LifeNote（記錄生活）</strong> 是一款重視純淨與隱私的私人多媒體日記應用。我們始終堅持<strong>無需註冊帳號、無廣告、無第三方統計與追蹤 SDK</strong>，亦<strong>不會收集、出售或分享</strong>您的任何個人資料。</p>
 
         <h2>1. 資料收集與儲存方式</h2>
         <ul>
-          <li><strong>開發者不收集任何資料：</strong>您在 LifeNote 中建立的所有文字、標籤、照片、影片、語音備忘錄、提醒與地理座標皆僅儲存於您的裝置本機。我們不設任何開發者伺服器，絕不會上傳或存取您的任何內容。</li>
-          <li><strong>可選個人 iCloud 增量備份：</strong>當您於「設定」中開啟 iCloud 備份時，應用僅透過 Apple 為您的個人 Apple ID 提供的私有 iCloud 容器（<code>iCloud.com.tobytaro.LifeNote</code>）備份資料庫與媒體檔案，開發者完全無法讀取或存取。</li>
-          <li><strong>本機安全設定：</strong>密碼鎖與 Face ID / Touch ID 設定僅保留於裝置本機，不會同步至 iCloud 或傳送至外部。</li>
+          <li><strong>開發者不收集任何資料：</strong>您在 LifeNote 中建立的文字、故事、標籤、照片、影片、語音備忘錄、轉寫文本、心理狀態與地理座標皆僅儲存於您的裝置本機。我們不設任何開發者伺服器，絕不會上傳或存取您的任何內容。</li>
+          <li><strong>可選統一 iCloud 多裝置同步與備份：</strong>當您於「設定」中開啟 iCloud 多裝置同步與備份時，應用僅透過 Apple 為您的個人 Apple ID 提供的私有 CloudKit 容器（<code>iCloud.com.tobytaro.LifeNote</code>）在您的 iPhone 與 iPad 之間同步與備份資料，開發者完全無法讀取或存取。</li>
+          <li><strong>100% 本機智慧與檢索：</strong>離線語音轉寫、Apple Vision 相片文字辨識（OCR）、畫面場景理解與本機語意向量檢索皆完全在裝置端執行，索引僅存於本機，絕不上傳雲端或用於訓練外部模型。</li>
+          <li><strong>本機安全鎖與密碼找回：</strong>密碼鎖與 Face ID / Touch ID 設定僅保留於裝置本機，不會同步至 iCloud 或傳送至外部。連續輸錯 3 次應用密碼後，可透過本機 iOS 裝置驗證（Face ID / Touch ID / 裝置密碼）安全重設或關閉。</li>
         </ul>
 
-        <h2>2. 系統權限說明（僅於您主動操作時請求）</h2>
+        <h2>2. 系統權限與 Apple 原生服務說明（僅於您主動操作時請求）</h2>
         <ul>
           <li><strong>相機與麥克風：</strong>僅在您主動拍照、錄影或錄製語音備忘錄時使用。</li>
-          <li><strong>照片圖庫：</strong>僅在您選取照片／影片、啟用讀取原圖拍攝日期／位置 EXIF 中繼資料，或儲存拍攝照片時存取。</li>
-          <li><strong>定位權限（使用期間）：</strong>僅在您標記目前位置或開啟「地圖」分頁顯示目前位置時使用。</li>
-          <li><strong>Face ID / Touch ID：</strong>僅於啟用密碼鎖時在本機進行解鎖驗證，生物特徵資料由 iOS 系統安全處理，應用絕不存取或儲存。</li>
-          <li><strong>通知權限：</strong>僅用於傳送您為日記設定的本機提醒通知。</li>
+          <li><strong>照片圖庫：</strong>僅在您選取照片／影片、讀取原圖拍攝日期／時區／位置 EXIF 中繼資料，或儲存拍攝照片時存取。</li>
+          <li><strong>定位權限（使用期間）：</strong>用於標記記錄與事件地點、解析事件當地時區、在「地圖」分頁顯示目前位置、推薦附近地點及取得事件天氣。</li>
+          <li><strong>語音辨識（本機離線）：</strong>僅在您啟用語音轉寫時，於裝置本機將語音備忘錄轉為可搜尋文字。</li>
+          <li><strong>Apple WeatherKit（事件天氣）：</strong>取得記錄的即時或歷史天氣（2021 年 8 月 1 日起）時，僅向 Apple 官方 WeatherKit 原生服務傳送事件座標與時間點，不包含使用者識別碼或任何日記內容，無任何第三方天氣服務商。官方 Apple Weather 商標與資料來源法律聲明連結位於「設定」頁底部。</li>
+          <li><strong>Apple「健康」（HealthKit · 心理狀態單向只寫）：</strong>嚴格可選且預設關閉。啟用後，僅將您在筆記中手動記錄的心理狀態（<code>HKStateOfMind</code>）單向寫入 Apple「健康」。LifeNote 絕不讀取您的任何健康資料，絕不上傳至開發者伺服器，亦絕不用於廣告、行銷或資料探勘。</li>
+          <li><strong>Apple 手記建議（JournalingSuggestions）：</strong>僅於您主動點擊編輯列星芒按鈕時呼叫系統隱私選擇器；應用僅於您確認匯入後才接收所選項目，並僅存於本機或您的個人私有 iCloud 容器。</li>
+          <li><strong>Face ID / Touch ID：</strong>僅於啟用密碼鎖時在本機進行解鎖與忘記密碼的裝置驗證，生物特徵資料由 iOS 系統安全處理，應用絕不存取或儲存。</li>
+          <li><strong>靜默同步通知（<code>remote-notification</code>）：</strong>僅用於喚醒個人私有 CloudKit 容器的多裝置同步更新，絕不傳送任何促銷或行銷推播。</li>
         </ul>
 
-        <h2>3. 追蹤與第三方服務</h2>
-        <p>LifeNote 未整合任何第三方廣告、分析統計或追蹤 SDK。</p>
+        <h2>3. 追蹤、購買與第三方服務</h2>
+        <p>LifeNote 未整合任何第三方廣告、分析統計、當機回報或跨應用追蹤 SDK。可選訂閱、終生買斷、家人共享與創始 Pro 資格驗證皆完全透過 Apple StoreKit 2 處理。</p>
 
-        <h2>4. 資料控制與刪除</h2>
-        <p>您可隨時於應用內刪除任何紀錄或媒體，亦可移除應用或至 iOS「設定 → Apple 帳號 → iCloud」刪除個人備份資料。</p>
+        <h2>4. 資料匯出、控制與刪除</h2>
+        <p>您的資料始終屬於您。全量無損 <strong>Open Vault</strong> 匯出與匯入永久免費，可選的「按需匯出記憶包」支援依故事、標籤或日期範圍匯出（可選隱藏精確座標與排除私密標籤）。您可隨時於應用內刪除任何紀錄或媒體（並於「最近刪除」徹底清除），亦可移除應用或至 iOS「設定 → Apple 帳號 → iCloud」管理與刪除個人 iCloud 資料。</p>
+
+        <h2>5. 未成年人隱私</h2>
+        <p>鑑於 LifeNote 不收集任何使用者的個人資訊，我們亦不會有意收集未成年人的任何個人資訊。</p>
 
         <div class="contact-box">
           <strong>聯絡與支援</strong><br />
